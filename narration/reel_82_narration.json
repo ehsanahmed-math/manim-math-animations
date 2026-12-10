@@ -1,0 +1,84 @@
+{
+  "voice": "af_heart",
+  "language": "en-us",
+  "speed": 1.0,
+  "track_duration": 53.2667,
+  "reuse_unchanged_segments": true,
+  "segments": [
+    {
+      "start": 0.15,
+      "latest_end": 3.242,
+      "text": "This sunflower is built from one rule and one angle."
+    },
+    {
+      "start": 3.542,
+      "latest_end": 6.527,
+      "text": "Change the angle by one degree, and it falls apart."
+    },
+    {
+      "start": 7.077,
+      "latest_end": 12.452,
+      "text": "The rule: place each new seed a little farther out, turned by the same angle from the last one."
+    },
+    {
+      "start": 12.952,
+      "latest_end": 16.535,
+      "text": "Turn by half a circle, and the seeds line up in just two spokes."
+    },
+    {
+      "start": 16.885,
+      "latest_end": 19.081,
+      "text": "A third of a circle gives three spokes."
+    },
+    {
+      "start": 19.481,
+      "latest_end": 21.144,
+      "text": "Two fifths, five spokes."
+    },
+    {
+      "start": 21.444,
+      "latest_end": 22.723,
+      "text": "Three eighths, eight."
+    },
+    {
+      "start": 23.073,
+      "latest_end": 25.098,
+      "text": "Any fraction of a turn leaves gaps."
+    },
+    {
+      "start": 25.548,
+      "latest_end": 31.307,
+      "text": "These fractions are closing in on one special angle, about one hundred thirty-seven and a half degrees."
+    },
+    {
+      "start": 31.857,
+      "latest_end": 36.272,
+      "text": "It comes from the golden ratio, the number that fractions approximayte worst."
+    },
+    {
+      "start": 36.622,
+      "latest_end": 39.65,
+      "text": "So the seeds never line up, and they fill every gap."
+    },
+    {
+      "start": 40.25,
+      "latest_end": 45.262,
+      "text": "Look closely and you'll still see spirals: thirty-four one way, fifty-five the other."
+    },
+    {
+      "start": 45.512,
+      "latest_end": 47.153,
+      "text": "Both Fibonacci numbers."
+    },
+    {
+      "start": 47.653,
+      "latest_end": 50.105,
+      "text": "Nudge it one degree, and the spokes come back."
+    },
+    {
+      "start": 50.705,
+      "latest_end": 52.09,
+      "text": "One angle, no gaps."
+    }
+  ]
+}

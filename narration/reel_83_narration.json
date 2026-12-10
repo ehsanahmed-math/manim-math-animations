@@ -1,0 +1,74 @@
+{
+  "voice": "af_heart",
+  "language": "en-us",
+  "speed": 1.0,
+  "track_duration": 46.1333,
+  "reuse_unchanged_segments": true,
+  "segments": [
+    {
+      "start": 0.15,
+      "latest_end": 3.626,
+      "text": "Can a single line, with no width at all, fill an entire square?"
+    },
+    {
+      "start": 4.076,
+      "latest_end": 7.339,
+      "text": "Start with this simple path through the four quarters of a square."
+    },
+    {
+      "start": 7.789,
+      "latest_end": 11.862,
+      "text": "Now shrink it into each quarter, turn the corner copies, and join them up."
+    },
+    {
+      "start": 12.212,
+      "latest_end": 14.024,
+      "text": "Same rule, again and again."
+    },
+    {
+      "start": 14.574,
+      "latest_end": 19.074,
+      "text": "Every step, the line gets about twice as long, and the gaps get twice as small."
+    },
+    {
+      "start": 19.624,
+      "latest_end": 20.689,
+      "text": "Here's the key."
+    },
+    {
+      "start": 20.939,
+      "latest_end": 22.644,
+      "text": "Pick one moment of the journey."
+    },
+    {
+      "start": 22.994,
+      "latest_end": 28.582,
+      "text": "At every step, the dot stays inside the same shrinking square: a quarter, then a quarter of that."
+    },
+    {
+      "start": 29.032,
+      "latest_end": 34.684,
+      "text": "So in the limit, it lands on one exact point, and every point of the square gets reached this way."
+    },
+    {
+      "start": 35.684,
+      "latest_end": 38.968,
+      "text": "That limit is one unbroken curve covering the whole square."
+    },
+    {
+      "start": 39.318,
+      "latest_end": 42.09,
+      "text": "David Hilbert described it in eighteen ninety-one."
+    },
+    {
+      "start": 42.69,
+      "latest_end": 43.627,
+      "text": "One line."
+    },
+    {
+      "start": 43.877,
+      "latest_end": 44.9,
+      "text": "The whole square."
+    }
+  ]
+}

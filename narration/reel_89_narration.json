@@ -1,0 +1,76 @@
+{
+  "voice": "af_heart",
+  "language": "en-us",
+  "speed": 1.0,
+  "track_duration": 48.8,
+  "reuse_unchanged_segments": true,
+  "notes": "'text' is the written script (captions). 'tts_text' is what the voice reads where it differs: 'Voro-noy' gives vor-oh-NOY (the brief's pronunciation); as written, Kokoro says VOR-uh-noy. New override: for the user to audition.",
+  "segments": [
+    {
+      "start": 0.15,
+      "latest_end": 5.589,
+      "text": "A giraffe's coat, cracked mud and a dragonfly's wing all look like they follow the same rule."
+    },
+    {
+      "start": 6.289,
+      "latest_end": 7.525,
+      "text": "Scatter some seeds."
+    },
+    {
+      "start": 7.825,
+      "latest_end": 11.024,
+      "text": "Around each one, grow a circle, all at the same speed."
+    },
+    {
+      "start": 11.474,
+      "latest_end": 14.289,
+      "text": "Where two circles meet, they stop, and leave a wall."
+    },
+    {
+      "start": 14.689,
+      "latest_end": 18.933,
+      "text": "Every point on that wall is exactly as far from one seed as from the other."
+    },
+    {
+      "start": 19.233,
+      "latest_end": 20.917,
+      "text": "It's a perfectly straight line."
+    },
+    {
+      "start": 21.367,
+      "latest_end": 25.803,
+      "text": "Where three circles meet, you get a corner, equally far from all three seeds."
+    },
+    {
+      "start": 26.303,
+      "latest_end": 31.358,
+      "text": "Each region ends up holding every point that's closer to its own seed than to any other."
+    },
+    {
+      "start": 31.658,
+      "latest_end": 33.577,
+      "text": "It's called a Voronoi diagram.",
+      "tts_text": "It's called a Voro-noy diagram."
+    },
+    {
+      "start": 34.127,
+      "latest_end": 36.6,
+      "text": "Thicken the walls, and it looks like a giraffe."
+    },
+    {
+      "start": 36.95,
+      "latest_end": 38.677,
+      "text": "Crack it, and it's dried mud."
+    },
+    {
+      "start": 39.027,
+      "latest_end": 41.927,
+      "text": "Fill it with veins, and you get a dragonfly's wing."
+    },
+    {
+      "start": 42.427,
+      "latest_end": 47.396,
+      "text": "Not exact copies, but nature keeps landing close to one rule: closest seed wins."
+    }
+  ]
+}

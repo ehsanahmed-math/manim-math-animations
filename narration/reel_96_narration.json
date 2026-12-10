@@ -1,0 +1,75 @@
+{
+  "voice": "af_heart",
+  "language": "en-us",
+  "speed": 1.0,
+  "track_duration": 49.5333,
+  "reuse_unchanged_segments": true,
+  "notes": "The brief's eight lines as thirteen cues, one per sentence (\"Why?\" stays with its answer), wording unchanged. Starts are laid out from the measured sentence lengths by generate_reel_96_narration.py --layout.",
+  "segments": [
+    {
+      "start": 0.15,
+      "latest_end": 3.327,
+      "text": "Leonardo da Vinci noticed a rule that trees follow."
+    },
+    {
+      "start": 3.677,
+      "latest_end": 6.705,
+      "text": "Cut a tree anywhere, and the branches add up to the trunk."
+    },
+    {
+      "start": 7.205,
+      "latest_end": 9.102,
+      "text": "Watch a tree split again and again."
+    },
+    {
+      "start": 9.402,
+      "latest_end": 12.387,
+      "text": "Every time a branch splits, the two new branches share it."
+    },
+    {
+      "start": 12.887,
+      "latest_end": 18.667,
+      "text": "Cut across it at any height, gather up all the circles you cut, and together they make exactly the trunk."
+    },
+    {
+      "start": 19.117,
+      "latest_end": 21.505,
+      "text": "But it's the areas that add up, not the widths."
+    },
+    {
+      "start": 21.805,
+      "latest_end": 27.116,
+      "text": "Two equal branches only need a trunk about one point four times as thick, not twice."
+    },
+    {
+      "start": 27.616,
+      "latest_end": 29.385,
+      "text": "Real trees follow it roughly."
+    },
+    {
+      "start": 29.685,
+      "latest_end": 33.033,
+      "text": "Measured trees land a bit either side of this rule, but close."
+    },
+    {
+      "start": 33.533,
+      "latest_end": 42.364,
+      "text": "Why? One explanation, from twenty eleven: built this way, a tree is equally strong against the wind everywhere, so no branch is the weak spot."
+    },
+    {
+      "start": 42.864,
+      "latest_end": 45.785,
+      "text": "Leonardo spotted it about five hundred years ago."
+    },
+    {
+      "start": 46.285,
+      "latest_end": 47.222,
+      "text": "Cut anywhere."
+    },
+    {
+      "start": 47.522,
+      "latest_end": 48.566,
+      "text": "It all adds up."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "voice": "af_heart",
+  "language": "en-us",
+  "speed": 1.0,
+  "track_duration": 47.8,
+  "reuse_unchanged_segments": true,
+  "segments": [
+    {
+      "start": 0.15,
+      "latest_end": 3.242,
+      "text": "Imagine folding a strip of paper in half ten times."
+    },
+    {
+      "start": 3.542,
+      "latest_end": 7.189,
+      "text": "Open every crease to a right angle, and out comes this dragon."
+    },
+    {
+      "start": 7.639,
+      "latest_end": 8.683,
+      "text": "Here's the trick."
+    },
+    {
+      "start": 9.033,
+      "latest_end": 11.485,
+      "text": "One fold opens into a simple corner."
+    },
+    {
+      "start": 11.885,
+      "latest_end": 15.126,
+      "text": "A second fold swings a copy of that corner around its end."
+    },
+    {
+      "start": 15.626,
+      "latest_end": 17.566,
+      "text": "Every new fold does the same thing:"
+    },
+    {
+      "start": 17.716,
+      "latest_end": 21.768,
+      "text": "copy the whole shape, swing it a quarter turn around its end, and attach it."
+    },
+    {
+      "start": 22.168,
+      "latest_end": 24.343,
+      "text": "Eight segments, sixteen, thirty-two…"
+    },
+    {
+      "start": 25.343,
+      "latest_end": 28.264,
+      "text": "Ten folds make one thousand twenty-four segments."
+    },
+    {
+      "start": 28.714,
+      "latest_end": 30.27,
+      "text": "And here's the strange part:"
+    },
+    {
+      "start": 30.42,
+      "latest_end": 32.275,
+      "text": "the line never crosses itself."
+    },
+    {
+      "start": 32.675,
+      "latest_end": 34.316,
+      "text": "It only touches at corners."
+    },
+    {
+      "start": 35.096,
+      "latest_end": 36.865,
+      "text": "And it fits with copies of itself."
+    },
+    {
+      "start": 37.165,
+      "latest_end": 42.284,
+      "text": "Spin four dragons around one point, and they lock together without sharing a single edge."
+    },
+    {
+      "start": 43.064,
+      "latest_end": 46.604,
+      "text": "Just folding paper, and a dragon that never crosses itself."
+    }
+  ]
+}
